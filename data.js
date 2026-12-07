@@ -113,7 +113,7 @@ window.PRODUCTS = [
     {
     id: 'seculus-39007g0svnq5',
     brand: 'Seculus',
-    name: 'Seculus 39007G0SVNQ5',
+    name: 'Seculus Deck Diver 39007G0SVNQ5',
     category: 'Automático',
     price: 1450.00,
     compareAt: 1599.00,
