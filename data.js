@@ -42,7 +42,7 @@ window.PRODUCTS = [
       'Diâmetro da caixa': '40 mm',
       'Tecnologia': 'Analógico',
       'Movimento': 'Quartzo',
-      'Vidro': "Cristal de safira',
+      'Vidro': 'Cristal de safira',
       'Resistência à água': '30m',
       'Garantia': '12 meses de garantia de fábrica'
     },
@@ -72,7 +72,7 @@ window.PRODUCTS = [
       'Diâmetro da caixa': '40 mm',
       'Tecnologia': 'Solartech',
       'Movimento': 'Quartzo solar',
-      'Vidro': "Cristal de safira',
+      'Vidro': 'Cristal de safira',
       'Resistência à água': '100m',
       'Garantia': '12 meses de garantia de fábrica'
     },
@@ -104,7 +104,7 @@ window.PRODUCTS = [
       'Diâmetro da caixa': '48 mm',
       'Tecnologia': 'Analógico',
       'Movimento': 'Quartzo',
-      'Vidro': "Cristal mineral',
+      'Vidro': 'Cristal mineral',
       'Resistência à água': '50m',
       'Garantia': '12 meses de garantia de fábrica'
     },
@@ -133,7 +133,7 @@ window.PRODUCTS = [
       'Diâmetro da caixa': '40 mm',
       'Tecnologia': 'Mecânico',
       'Movimento': 'Automático',
-      'Vidro': "Cristal de safira',
+      'Vidro': 'Cristal de safira',
       'Resistência à água': '100m',
       'Garantia': '24 meses pelo fabricante Seculus Brasil'
     },
@@ -161,7 +161,7 @@ window.PRODUCTS = [
       'Diâmetro da caixa': '40 mm',
       'Tecnologia': 'Mecânico',
       'Movimento': 'Automático',
-      'Vidro': "Cristal mineral',
+      'Vidro': 'Cristal mineral',
       'Resistência à água': '100m',
       'Garantia': '12 meses de garantia de fábrica'
     },
