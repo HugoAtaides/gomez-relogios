@@ -40,8 +40,7 @@ window.PRODUCTS = [
       'Marca': 'Orient',
       'Modelo': 'Eternal MGSS1269 G1KX',
       'Diâmetro da caixa': '40 mm',
-      'Tecnologia': 'Analógico',
-      'Movimento': 'Quartzo',
+      'Tecnologia': 'Quartzo',
       'Vidro': 'Cristal de safira',
       'Resistência à água': '30m',
       'Garantia': '12 meses de garantia de fábrica'
@@ -102,8 +101,7 @@ window.PRODUCTS = [
       'Marca': 'Mondaine',
       'Modelo': '32951G0MVNE2',
       'Diâmetro da caixa': '48 mm',
-      'Tecnologia': 'Analógico',
-      'Movimento': 'Quartzo',
+      'Tecnologia': 'Quartzo',
       'Vidro': 'Cristal mineral',
       'Resistência à água': '50m',
       'Garantia': '12 meses de garantia de fábrica'
