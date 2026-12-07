@@ -51,7 +51,7 @@ window.PRODUCTS = [
   {
     id: 'orient-mbss-c308',
     brand: 'Orient',
-    name: 'Orient MBSSC308',
+    name: 'Orient Solartech Cronógrafo MBSSC308',
     category: 'Solar',
     price: 1398.00,
     compareAt: 1498.00,
